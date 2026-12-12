@@ -32,18 +32,16 @@ Nhóm có bốn người nên thêm vai thứ tư, **Người soát** (chạy `k
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @hann1holic
-
-- Việc đã làm:
-- Điều học được:
 ### @thanhnt-da
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Giữ repo và máy chạy script: huấn luyện v2, chạy `theo_doi.py`, `ap_nguong.py`, `kiem_dinh.py`, `nang_cao.py` và đẩy `ket-qua/`. Ghép hai PR của nhóm, sửa ngưỡng DI cho khớp ngưỡng Ngày 10 và cho Charter khớp `nguong.csv`. Điền cổng G1–G5 (chu trình 1), tám vật V1–V8 (chu trình 2), đăng ký trước dòng 3–4 và câu 3 CUSUM của Phần B.
+- Điều học được: Muốn tái hiện một quyết định cũ phải giữ đúng phiên bản code tính đặc trưng chứ không chỉ mô hình, vì cùng một hồ sơ tính theo quy tắc mới (như quy đổi đề B ở TD-04) có thể ra số khác. CUSUM bắt được điểm bắt đầu của thay đổi ở T4 và T6, nhưng một báo động không nối được với nhật ký thay đổi (T2) chỉ là nhiễu đúng như ARL0 ≈ 465 dự báo.
+
 ### @aialphaproduct
 
 - Việc đã làm:
 - Điều học được:
+
 ### @dungtran16042003-afk
 
 - Việc đã làm: Điền mục 4 (giám sát của con người) và mục 5 (đề xuất, ba việc có người chịu và hạn) của báo cáo vòng đời, `lab-11.md`, mục “Vòng đời mô hình” của Charter và Phần C (CBPE, conformal, ký số), lấy số từ `ket-qua/`.
