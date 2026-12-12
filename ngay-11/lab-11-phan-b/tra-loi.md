@@ -27,10 +27,10 @@
 
 ## 3 · CUSUM
 
-- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): …
-- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): …
-- Báo động không nối được với thay đổi nào trong nhật ký: …
-- Giải thích bằng ARL0: …
+- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): Q02406 (phía tăng, báo ở Q02421), khớp với việc đổi sang đề B (TD-03) làm tỷ lệ đề xuất duyệt nhảy từ 0.48 (T3) lên 0.87 (T4).
+- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): Q04107 (phía giảm, báo ở Q04116), khớp với ngưỡng 0.58 chưa được duyệt trong nhật ký vận hành T6 làm tỷ lệ đề xuất duyệt giảm từ 0.53 (T5) xuống 0.41 (T6).
+- Báo động không nối được với thay đổi nào trong nhật ký: Lần báo 1, phía giảm, báo ở Q01503 (T2), điểm bắt đầu Q01494. Nhật ký thay đổi không có dòng nào ở T2 (TD-01 ở T0, TD-02 mới bắt đầu ở T3), và tỷ lệ đề xuất duyệt T2 là 0.58, gần mốc p0 = 0.593.
+- Giải thích bằng ARL0: Với k = 0.5 và h = 5, ARL0 ≈ 465: khi không có thay đổi nào, mỗi phía vẫn báo sai trung bình một lần sau khoảng 465 quyết định. Trên chuỗi 4.800 quyết định, kỳ vọng khoảng 4800/465 ≈ 10 báo sai mỗi phía, khoảng 20 cho cả hai phía; file ghi tổng 34 lần báo kể cả báo lặp. Vì vậy một lần báo ở T2, nằm ngay trong giai đoạn dùng làm mốc và không nối được với thay đổi nào, nhiều khả năng là báo động sai. Chỉ các lần báo nối được với nhật ký thay đổi hay cột nguong (T3 với TD-02, T4 với TD-03, T5 với TD-04 và TD-05, T6 với ngưỡng 0.58) mới là bằng chứng.
 
 ## 4 · Lực kiểm định của DI
 
