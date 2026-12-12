@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 11
 
-- **Tên nhóm**
+- **Tên nhóm**: ZEPHYRUS
 - **Lớp**
 - **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**
 
@@ -8,27 +8,43 @@
 
 Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 11 và capstone vào cột Phân công.
 
-| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
-|---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| STT | Tên GitHub           | Họ và tên           | MSSV        | Phân công |
+| --: | -------------------- | ------------------- | ----------- | --------- |
+|   1 | hann1holic           | Lê Huy Anh          | 2A202603786 | Lab 11 bước 1 (sổ đăng ký, mục 1 báo cáo); Phần B câu 1–2 (PSI dưới H0, đa kiểm định); capstone: ma trận kiểm soát dòng 1–4 |
+|   2 | aialphaproduct       | Lưu Thanh Mỹ        | 2A202603532 | Lab 11 bước 2–3 (ngưỡng dòng 4, nhật ký giám sát, mục 2); Phần B câu 4–5 (lực kiểm định DI, monitoring theatre); capstone: ma trận kiểm soát dòng 5–8 |
+|   3 | thanhnt-da           | Nguyễn Trường Thành | 2A202603512 | Giữ repo: máy duy nhất chạy script và đẩy `ket-qua/`; Lab 11 bước 4 (điều tra T6, mục 3) và mục 6 ca thật; Phần B câu 0 (đăng ký trước, commit riêng) và câu 3 (CUSUM); chạy `labkit` trước khi nộp |
+|   4 | dungtran16042003-afk | Nguyễn Tấn Dũng     | 2A202603734 | Lab 11 bước 5–6 (giám sát của con người, đề xuất, mục 4–5, `lab-11.md`); capstone: mục “Vòng đời mô hình” trong Charter; Phần C (điểm thưởng, không bắt buộc) |
 
 ## Vai trong ba chu trình và Lab 11
 
 Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to dữ liệu, bản tóm tắt, đối chiếu số với `ket-qua/`, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-11/lab-11.md`).
 
-| Phần | Người gõ | Người đọc | Người chạy |
-|---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | | | |
-| Chu trình 2 · Tái hiện quyết định | | | |
-| Chu trình 3 · Ngưỡng | | | |
-| Lab 11 | | | |
+Nhóm có bốn người nên thêm vai thứ tư, **Người soát** (chạy `kiem_*.py`, đối chiếu luật trong `RULES.md`, kiểm nguồn).
+
+| Phần | Người gõ | Người đọc | Người chạy | Người soát |
+|---|---|---|---|---|
+| Chu trình 1 · Cổng và bằng chứng | @hann1holic | @aialphaproduct | @thanhnt-da | @dungtran16042003-afk |
+| Chu trình 2 · Tái hiện quyết định | @dungtran16042003-afk | @hann1holic | @aialphaproduct | @thanhnt-da |
+| Chu trình 3 · Ngưỡng | @thanhnt-da | @dungtran16042003-afk | @hann1holic | @aialphaproduct |
+| Lab 11 | @aialphaproduct | @dungtran16042003-afk | @thanhnt-da (máy giữ `ket-qua/`) | @hann1holic |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @hann1holic
+
+- Việc đã làm:
+- Điều học được:
+### @thanhnt-da
+
+- Việc đã làm:
+- Điều học được:
+### @aialphaproduct
+
+- Việc đã làm:
+- Điều học được:
+### @dungtran16042003-afk
 
 - Việc đã làm:
 - Điều học được:
