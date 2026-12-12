@@ -46,8 +46,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 ### @dungtran16042003-afk
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Điền mục 4 (giám sát của con người) và mục 5 (đề xuất, ba việc có người chịu và hạn) của báo cáo vòng đời, `lab-11.md`, mục “Vòng đời mô hình” của Charter và Phần C (CBPE, conformal, ký số), lấy số từ `ket-qua/`.
+- Điều học được: Tỷ lệ đảo đề xuất của nhân viên tăng từ 0.29 ở T1 lên 0.43 ở T4 trước khi nhãn thật về, nên đó là tín hiệu sớm. Tháng 6 chỉ thấy được qua vết kiểm toán (ngưỡng 0.58 so với 0.50 đã duyệt, 84 hồ sơ), vì PSI không đổi và CBPE không bắt được.
 
 ### @hann1holic
 
