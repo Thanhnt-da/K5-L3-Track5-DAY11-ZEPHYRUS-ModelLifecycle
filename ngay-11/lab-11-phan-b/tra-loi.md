@@ -34,14 +34,20 @@
 
 ## 4 · Lực kiểm định của DI
 
-- Các tháng có KTC 95% không chứa 0,80: …
-- Số ứng viên nữ cần để phát hiện DI = 0,80: …
-- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: …
+- Các tháng có KTC 95% không chứa 0,80: T4 (KTC [0.91, 1.00]) và T6 (KTC [0.50, 0.75]).
+- Số ứng viên nữ cần để phát hiện DI = 0,80: 362 ứng viên nữ (khoảng 4 tháng gộp với ~100 nữ/tháng), theo bảng cỡ mẫu trong `ket-qua/phan-b-co-mau.md` với p_nam = 0.59, α = 0.05, lực 0.80.
+- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: Gộp dữ liệu liên tiếp theo cửa sổ trượt 3-4 tháng để đảm bảo đủ n nữ (≥ 362); báo cáo KTC 95% bootstrap mỗi quý thay vì điểm ước lượng đơn; đặt ngưỡng hành động ở DI < 0.80 với KTC 95% không chứa 0.80; tăng cường thu hút ứng viên nữ để nâng cỡ mẫu hàng tháng.
 
 ## 5 · Monitoring theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do, mỗi đoạn một câu: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 1, 3, 5, 6, 8, 10
+- Lý do, mỗi đoạn một câu:
+  - Đoạn 1: Gộp cả 6 tháng để tính PSI một lần che giấu trôi từng tháng; T4 có PSI 1.29 biến mất khi tính PSI trung bình tổng thể.
+  - Đoạn 3: Chạy 240 phép kiểm không hiệu chỉnh đa kiểm định và dùng p < 0.05 khi α/m = 0.00208 (Bonferroni), nên khuyến nghị huấn luyện lại dựa trên báo động sai.
+  - Đoạn 5: DI tăng từ 0.91 lên 0.99 không phải do mô hình được cải thiện mà do phân phối đầu vào thay đổi (đề B T4); nhận công cải tiến công bằng mà không phân tích nguyên nhân là sai lệch.
+  - Đoạn 6: Đặt ngưỡng PSI sau khi xem đủ 6 tháng dữ liệu để vừa khớp kết quả là p-hacking; ngưỡng phải được đặt và ký trước khi có dữ liệu vận hành.
+  - Đoạn 8: PSI đầu vào không vượt ngưỡng ở T6 không chứng minh hiệu năng mô hình vẫn như lúc kiểm định; trôi khái niệm (concept drift) có thể xảy ra dù đầu vào ổn định.
+  - Đoạn 10: p = 0.03 (loại xe, T5) là ô bị loại sau hiệu chỉnh Bonferroni và BH; đây nhiều khả năng là báo động sai và không đủ bằng chứng để dừng mô hình.
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
