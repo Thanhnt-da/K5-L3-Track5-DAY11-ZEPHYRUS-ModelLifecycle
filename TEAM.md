@@ -32,3 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @hann1holic
+
+- Việc đã làm: Thử cổng tự duyệt, đưa DriverFast 2.0 qua hai bước chuyển hợp lệ và đối chiếu mã băm với báo cáo. Chạy các bài PSI và đa kiểm định, rồi điền bốn dòng G1–G4 của ma trận kiểm soát.
+- Điều học được: Sổ đăng ký lưu cả lần bị từ chối nên mình có thể truy lại ai đã thử chuyển phiên bản và vì sao cổng chặn. Khi so 24 cặp đặc trưng–tháng, một p-value dưới 0,05 vẫn có thể chưa đủ để báo động sau hiệu chỉnh.

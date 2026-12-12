@@ -4,9 +4,9 @@
 
 ## 1. Sổ đăng ký mô hình
 
-- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: …
-- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: …
-- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: …
+- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: DriverFast 2.0 ở `VAN_HANH`, mã băm mô hình `2d8267ed`.
+- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: Ở bước 2 trong sổ, `NHOM_PT` tự đề nghị chuyển thẳng từ `PHAT_TRIEN` sang `VAN_HANH`. Cổng từ chối vì bỏ qua `KIEM_DINH`, nhóm phát triển tự duyệt, hồ sơ thiếu `EV-GS` và `EV-CN`, và lần thử chưa có ghi chú nêu căn cứ.
+- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: Trưởng phòng Rủi ro AI (`RR_AI`) duyệt chuyển sang `KIEM_DINH` dựa trên datasheet (`EV-DS`), kiểm định công bằng (`EV-CB`) và model card (`EV-MC`). Sau đó, Ủy ban Quản trị AI (`UB_AI`) duyệt `VAN_HANH` dựa trên báo cáo kiểm định độc lập (`EV-KD`), kế hoạch giám sát có ngưỡng và hành động (`EV-GS`) và thiết kế giám sát của con người (`EV-CN`).
 
 ## 2. Sáu tháng giám sát
 

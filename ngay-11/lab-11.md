@@ -11,3 +11,4 @@
 ## Nguồn đã kiểm lại
 
 - …
+- Mã băm và các lượt duyệt ở mục 1 đã được đối chiếu với [sổ đăng ký mô hình](../ket-qua/so-mo-hinh.json). Các số ở Phần B, câu 1–2, đã được đối chiếu với [kết quả PSI](../ket-qua/phan-b-psi-null.md) và [kết quả đa kiểm định](../ket-qua/phan-b-da-kiem.md).
