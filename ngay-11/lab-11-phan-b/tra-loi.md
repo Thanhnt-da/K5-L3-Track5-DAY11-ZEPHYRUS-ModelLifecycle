@@ -6,8 +6,8 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
+| PSI tháng t | Phân phối của bốn đặc trưng trong tháng t giống phân phối ở tập kiểm định cố định. | Phân phối của ít nhất một đặc trưng trong tháng t khác tập kiểm định. | 0.01 mỗi tháng | Một phía phải theo PSI lớn nhất trong bốn đặc trưng. |
+| Đặc trưng × tháng | Tỷ lệ hồ sơ theo các khoảng của đặc trưng trong tháng t giống lúc kiểm định. | Tỷ lệ hồ sơ ở ít nhất một khoảng khác lúc kiểm định. | 0.05, áp dụng Bonferroni và BH trên cùng họ 24 phép kiểm. | Giả thuyết khác biệt không định hướng. Bác bỏ ở đuôi phải của thống kê χ². |
 | Tỷ lệ duyệt theo thời gian | … | … | … | … |
 | DI giới tính tháng t | … | … | … | … |
 
