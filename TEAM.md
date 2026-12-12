@@ -38,10 +38,10 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được: Muốn tái hiện một quyết định cũ phải giữ đúng phiên bản code tính đặc trưng chứ không chỉ mô hình, vì cùng một hồ sơ tính theo quy tắc mới (như quy đổi đề B ở TD-04) có thể ra số khác. CUSUM bắt được điểm bắt đầu của thay đổi ở T4 và T6, nhưng một báo động không nối được với nhật ký thay đổi (T2) chỉ là nhiễu đúng như ARL0 ≈ 465 dự báo.
 
 ### @aialphaproduct
-
-- Việc đã làm:
-- Điều học được:
-
+- Việc đã làm: Đặt ngưỡng cho 4 chỉ số (PSI, TY_LE_KHOP, DI, LECH_TY_LE_DUYET), điền nhật ký giám sát 6 tháng, và tìm ra 6 đoạn lỗi trong báo cáo nhà cung cấp.
+- Điều học được: Ngưỡng cần ba thứ — con số, người có quyền hành động, và hành động cụ thể; thiếu một trong ba thì cảnh báo bị bỏ qua.ví dụ: đặt ngưỡng cho LECH_TY_LE_DUYET, điền nhật ký giám sát 6 tháng, hay phân tích monitoring theatre).
+- Điều học được: Một điều bạn hiểu ra từ bài này.
+  
 ### @dungtran16042003-afk
 
 - Việc đã làm: Điền mục 4 (giám sát của con người) và mục 5 (đề xuất, ba việc có người chịu và hạn) của báo cáo vòng đời, `lab-11.md`, mục “Vòng đời mô hình” của Charter và Phần C (CBPE, conformal, ký số), lấy số từ `ket-qua/`.
