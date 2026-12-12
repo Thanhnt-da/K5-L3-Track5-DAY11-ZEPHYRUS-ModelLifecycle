@@ -8,8 +8,8 @@
 |---|---|---|---|---|
 | PSI tháng t | Phân phối của bốn đặc trưng trong tháng t giống phân phối ở tập kiểm định cố định. | Phân phối của ít nhất một đặc trưng trong tháng t khác tập kiểm định. | 0.01 mỗi tháng | Một phía phải theo PSI lớn nhất trong bốn đặc trưng. |
 | Đặc trưng × tháng | Tỷ lệ hồ sơ theo các khoảng của đặc trưng trong tháng t giống lúc kiểm định. | Tỷ lệ hồ sơ ở ít nhất một khoảng khác lúc kiểm định. | 0.05, áp dụng Bonferroni và BH trên cùng họ 24 phép kiểm. | Giả thuyết khác biệt không định hướng. Bác bỏ ở đuôi phải của thống kê χ². |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| Tỷ lệ duyệt theo thời gian | Trên chuỗi 4.800 quyết định xếp theo mã, xác suất mô hình đề xuất DUYET giữ nguyên ở mức nền p0 là tỷ lệ duyệt của T1–T2. | Từ một quyết định nào đó, xác suất đề xuất DUYET dịch khỏi p0 (lên hoặc xuống) và giữ ở mức mới. | Không đặt α cố định: CUSUM với k = 0.5 và h = 5, tức ARL0 ≈ 465 quyết định giữa hai báo động sai ở mỗi phía khi H0 đúng. | Hai phía: duyệt tăng (nhận người không đạt) và duyệt giảm (loại oan) đều là rủi ro, nên chạy S⁺ và S⁻ song song. |
+| DI giới tính tháng t | Trong tháng t, DI giới tính (tỷ lệ đề xuất duyệt của nhóm thấp hơn chia cho nhóm cao hơn) lớn hơn hoặc bằng 0.80. | Trong tháng t, DI giới tính nhỏ hơn 0.80. | 0.05 mỗi tháng | Một phía trái: chỉ DI giảm dưới 0.80 mới là tác động bất lợi; DI không thể vượt 1 theo định nghĩa. |
 
 ## 1 · PSI dưới H0
 
